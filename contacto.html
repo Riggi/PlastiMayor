@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotizaciones Especiales y Contacto | PlastiMayor</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="barra-superior">
+        <div class="contenedor barra-superior-contenido">
+            <span>Venta de mayoreo y medio mayoreo en CDMX y Área Metropolitana</span>
+            <span>Horario de bodega: Lunes a Sábado de 8:00 a 18:00 h | <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a></span>
+        </div>
+    </div>
+
+    <header class="cabecera">
+        <div class="contenedor cabecera-contenido">
+            <a class="marca" href="index.html" aria-label="PlastiMayor, ir al inicio">
+                <img src="img/logo.png" alt="Logotipo de PlastiMayor Soluciones en Plástico">
+            </a>
+            <nav class="menu-principal" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a href="comprar.html">Mi Pedido</a>
+                <a class="activo" href="contacto.html">Cotizaciones y Contacto</a>
+            </nav>
+            <a id="resumen-cabecera" class="enlace-pedido-cabecera" href="comprar.html">Pedido: 0 pza(s) | $0.00 MXN</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="franja-titulo">
+            <div class="contenedor">
+                <p class="ruta-navegacion"><a href="index.html">Inicio</a> / Cotizaciones especiales y contacto</p>
+                <h1>Cotizaciones de alto volumen y atención a negocios</h1>
+                <p>Si requieres surtido mensual programado, tarimas completas o entregas fuera de la Ciudad de México, envíanos tus requerimientos.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor contacto-rejilla">
+                <div class="panel-caja">
+                    <h2>Solicitud de cotización institucional o por tarima</h2>
+                    <p style="color: #4b5d6b; font-size: 0.92rem; margin-bottom: 16px;">Respuesta formal por correo electrónico con tiempos de entrega y escala de descuento aplicable.</p>
+
+                    <form id="form-cotizacion">
+                        <div class="formulario-rejilla">
+                            <div class="campo-formulario campo-completo">
+                                <label for="cot-empresa">Nombre del negocio, escuela o empresa *</label>
+                                <input type="text" id="cot-empresa" required placeholder="Ej. Distribuidora de Envases del Centro">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="cot-correo">Correo electrónico de contacto *</label>
+                                <input type="email" id="cot-correo" required placeholder="adquisiciones@empresa.com.mx">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="cot-volumen">Volumen estimado (piezas) *</label>
+                                <input type="number" id="cot-volumen" min="50" value="100" required>
+                            </div>
+
+                            <div class="campo-formulario campo-completo">
+                                <label for="cot-categoria">Línea de interés principal *</label>
+                                <select id="cot-categoria" required>
+                                    <option value="Alimentos y Herméticos">Alimentos y Herméticos (Tuppers y botes roscados)</option>
+                                    <option value="Industrial y Bodega">Industrial y Bodega (Contenedores tipo pallet, cajas y gavetas)</option>
+                                    <option value="Hogar y Comercio">Hogar y Comercio (Cubetas, tinas y paquetes surtidos)</option>
+                                    <option value="Surtido mixto">Surtido mixto de varias líneas</option>
+                                </select>
+                            </div>
+
+                            <div class="campo-formulario campo-completo">
+                                <label for="cot-comentarios">Especificaciones del requerimiento *</label>
+                                <textarea id="cot-comentarios" required placeholder="Indica modelos de interés, frecuencia de compra y código postal de entrega..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="grupo-botones" style="margin-top: 16px;">
+                            <button type="submit" class="boton boton-primario">Enviar solicitud de cotización</button>
+                        </div>
+                    </form>
+
+                    <div id="aviso-cotizacion" class="aviso-estado" hidden></div>
+                </div>
+
+                <aside class="panel-caja">
+                    <h2>Datos de bodega y despacho</h2>
+                    <ul class="lista-datos-bodega">
+                        <li>
+                            <strong>Ubicación de almacén:</strong><br>
+                            Zona Industrial Granjas México, Alcaldía Iztacalco, C.P. 08400, Ciudad de México.
+                        </li>
+                        <li>
+                            <strong>Correo de ventas:</strong><br>
+                            <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a>
+                        </li>
+                        <li>
+                            <strong>Correo de facturación:</strong><br>
+                            <a href="mailto:facturacion@plastimayor.com.mx">facturacion@plastimayor.com.mx</a>
+                        </li>
+                        <li>
+                            <strong>Horario de mostrador y andén:</strong><br>
+                            Lunes a Viernes de 8:00 a 18:00 h<br>
+                            Sábados de 8:00 a 14:00 h
+                        </li>
+                        <li>
+                            <strong>Cobertura de reparto propio:</strong><br>
+                            Iztacalco, Iztapalapa, Venustiano Carranza, Benito Juárez, Cuauhtémoc, Gustavo A. Madero y Nezahualcóyotl.
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <div class="pie-rejilla">
+                <div>
+                    <h2>PlastiMayor</h2>
+                    <p>Comercializadora de envases, contenedores y artículos plásticos para negocios, almacenes y distribuidores en la Zona Metropolitana del Valle de México.</p>
+                </div>
+                <div>
+                    <h3>Secciones del sitio</h3>
+                    <ul>
+                        <li><a href="index.html">Página de inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo por categorías</a></li>
+                        <li><a href="comprar.html">Resumen de pedido y compra</a></li>
+                        <li><a href="contacto.html">Cotizaciones especiales y ubicación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Atención comercial</h3>
+                    <ul>
+                        <li>Zona Industrial Granjas México, Iztacalco, C.P. 08400, CDMX</li>
+                        <li>Correo: <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a></li>
+                        <li>Horario: Lunes a Sábado, 8:00 a 18:00 h</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pie-derechos">&copy; 2026 PlastiMayor Comercializadora Plástica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

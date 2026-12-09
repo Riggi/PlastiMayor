@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Pedido y Compra | PlastiMayor</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="barra-superior">
+        <div class="contenedor barra-superior-contenido">
+            <span>Venta de mayoreo y medio mayoreo en CDMX y Área Metropolitana</span>
+            <span>Horario de bodega: Lunes a Sábado de 8:00 a 18:00 h | <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a></span>
+        </div>
+    </div>
+
+    <header class="cabecera">
+        <div class="contenedor cabecera-contenido">
+            <a class="marca" href="index.html" aria-label="PlastiMayor, ir al inicio">
+                <img src="img/logo.png" alt="Logotipo de PlastiMayor Soluciones en Plástico">
+            </a>
+            <nav class="menu-principal" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a class="activo" href="comprar.html">Mi Pedido</a>
+                <a href="contacto.html">Cotizaciones y Contacto</a>
+            </nav>
+            <a id="resumen-cabecera" class="enlace-pedido-cabecera" href="comprar.html">Pedido: 0 pza(s) | $0.00 MXN</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="franja-titulo">
+            <div class="contenedor">
+                <p class="ruta-navegacion"><a href="index.html">Inicio</a> / Resumen de pedido y confirmación</p>
+                <h1>Resumen de pedido y datos de entrega</h1>
+                <p>Verifica las cantidades seleccionadas, revisa la aplicación de descuentos por mayoreo y registra los datos de recepción de tu mercancía.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor compra-disposicion">
+                <div class="panel-caja">
+                    <div class="encabezado-seccion" style="margin-bottom: 14px;">
+                        <h2>Partidas seleccionadas</h2>
+                        <a class="boton boton-secundario" href="catalogo.html">+ Agregar más productos</a>
+                    </div>
+
+                    <table class="tabla-resumen">
+                        <thead>
+                            <tr>
+                                <th>Artículo plástico</th>
+                                <th>Cantidad</th>
+                                <th>Precio aplicado</th>
+                                <th>Importe</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="cuerpo-resumen">
+                            <tr>
+                                <td colspan="5">Cargando partidas seleccionadas...</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="desglose-totales">
+                        <div class="fila-total">
+                            <span>Total de piezas:</span>
+                            <strong id="total-unidades">0 pza(s)</strong>
+                        </div>
+                        <div class="fila-total">
+                            <span>Subtotal a precio de lista:</span>
+                            <span id="subtotal-base">$0.00 MXN</span>
+                        </div>
+                        <div class="fila-total" style="color: #1b6e3d;">
+                            <span>Ahorro por tarifa de mayoreo:</span>
+                            <strong id="descuento-mayoreo">-$0.00 MXN</strong>
+                        </div>
+                        <div class="fila-total">
+                            <span>IVA (16%):</span>
+                            <span id="iva-calculado">$0.00 MXN</span>
+                        </div>
+                        <div class="fila-total fila-total-final">
+                            <span>TOTAL A PAGAR:</span>
+                            <span id="total-precio">$0.00 MXN</span>
+                        </div>
+                    </div>
+
+                    <div class="grupo-botones" style="justify-content: flex-end; margin-top: 16px;">
+                        <button type="button" id="btn-vaciar-pedido" class="boton boton-secundario">Vaciar selección</button>
+                    </div>
+                </div>
+
+                <div class="panel-caja">
+                    <h2>Datos de entrega y pago</h2>
+                    <p style="color: #4b5d6b; font-size: 0.9rem; margin-bottom: 16px;">Completa el formulario para emitir tu orden de surtido con folio único.</p>
+
+                    <form id="form-confirmar-pedido">
+                        <div class="formulario-rejilla">
+                            <div class="campo-formulario campo-completo">
+                                <label for="cliente-nombre">Nombre del cliente o razón social *</label>
+                                <input type="text" id="cliente-nombre" required placeholder="Ej. Abarrotes y Materias Primas Oriente">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="cliente-rfc">RFC (opcional para factura)</label>
+                                <input type="text" id="cliente-rfc" maxlength="13" placeholder="XAXX010101000">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="cliente-correo">Correo electrónico *</label>
+                                <input type="email" id="cliente-correo" required placeholder="compras@micomercio.mx">
+                            </div>
+
+                            <div class="campo-formulario campo-completo">
+                                <label for="cliente-direccion">Calle, número y colonia de entrega *</label>
+                                <input type="text" id="cliente-direccion" required placeholder="Av. Añil 450, Col. Granjas México">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="cliente-alcaldia">Alcaldía o municipio *</label>
+                                <input type="text" id="cliente-alcaldia" required placeholder="Iztacalco, CDMX">
+                            </div>
+
+                            <div class="campo-formulario">
+                                <label for="modalidad-entrega">Modalidad de entrega *</label>
+                                <select id="modalidad-entrega" required>
+                                    <option value="Envio en ruta CDMX">Envío en ruta CDMX</option>
+                                    <option value="Recoleccion en bodega Iztacalco">Recolección en bodega Iztacalco</option>
+                                </select>
+                            </div>
+
+                            <div class="campo-formulario campo-completo">
+                                <label for="metodo-pago">Método de pago *</label>
+                                <select id="metodo-pago" required>
+                                    <option value="Transferencia SPEI">Transferencia interbancaria SPEI</option>
+                                    <option value="Tarjeta bancaria">Tarjeta de débito o crédito empresarial</option>
+                                    <option value="PayPal Empresarial">Plataforma PayPal Empresarial</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grupo-botones" style="margin-top: 18px;">
+                            <button type="submit" class="boton boton-primario" style="width: 100%;">Confirmar y registrar orden de compra</button>
+                        </div>
+                    </form>
+
+                    <div id="mensaje-confirmacion" class="aviso-estado" hidden></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <div class="pie-rejilla">
+                <div>
+                    <h2>PlastiMayor</h2>
+                    <p>Comercializadora de envases, contenedores y artículos plásticos para negocios, almacenes y distribuidores en la Zona Metropolitana del Valle de México.</p>
+                </div>
+                <div>
+                    <h3>Secciones del sitio</h3>
+                    <ul>
+                        <li><a href="index.html">Página de inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo por categorías</a></li>
+                        <li><a href="comprar.html">Resumen de pedido y compra</a></li>
+                        <li><a href="contacto.html">Cotizaciones especiales y ubicación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Atención comercial</h3>
+                    <ul>
+                        <li>Zona Industrial Granjas México, Iztacalco, C.P. 08400, CDMX</li>
+                        <li>Correo: <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a></li>
+                        <li>Horario: Lunes a Sábado, 8:00 a 18:00 h</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pie-derechos">&copy; 2026 PlastiMayor Comercializadora Plástica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

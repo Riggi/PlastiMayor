@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Productos | PlastiMayor</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="barra-superior">
+        <div class="contenedor barra-superior-contenido">
+            <span>Venta de mayoreo y medio mayoreo en CDMX y Área Metropolitana</span>
+            <span>Horario de bodega: Lunes a Sábado de 8:00 a 18:00 h | <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a></span>
+        </div>
+    </div>
+
+    <header class="cabecera">
+        <div class="contenedor cabecera-contenido">
+            <a class="marca" href="index.html" aria-label="PlastiMayor, ir al inicio">
+                <img src="img/logo.png" alt="Logotipo de PlastiMayor Soluciones en Plástico">
+            </a>
+            <nav class="menu-principal" aria-label="Navegación principal">
+                <a href="index.html">Inicio</a>
+                <a class="activo" href="catalogo.html">Catálogo</a>
+                <a href="index.html#nosotros">Nosotros</a>
+                <a href="comprar.html">Mi Pedido</a>
+                <a href="contacto.html">Cotizaciones y Contacto</a>
+            </nav>
+            <a id="resumen-cabecera" class="enlace-pedido-cabecera" href="comprar.html">Pedido: 0 pza(s) | $0.00 MXN</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="franja-titulo">
+            <div class="contenedor">
+                <p class="ruta-navegacion"><a href="index.html">Inicio</a> / Catálogo de productos</p>
+                <h1>Catálogo general de artículos plásticos</h1>
+                <p>Filtra por línea de uso o busca por código SKU. Todas las cantidades seleccionadas se guardan automáticamente en tu pedido.</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="contenedor">
+                <div class="barra-filtros">
+                    <div class="botones-categoria" role="group" aria-label="Filtrar por categoría">
+                        <button type="button" class="boton-filtro activo" data-filtro-categoria="todos">Todas las líneas (6)</button>
+                        <button type="button" class="boton-filtro" data-filtro-categoria="alimentos">Alimentos y Herméticos</button>
+                        <button type="button" class="boton-filtro" data-filtro-categoria="industrial">Industrial y Bodega</button>
+                        <button type="button" class="boton-filtro" data-filtro-categoria="hogar-comercio">Hogar y Comercio</button>
+                    </div>
+                    <div class="buscador-catalogo">
+                        <label for="busqueda-producto" hidden>Buscar producto</label>
+                        <input type="search" id="busqueda-producto" placeholder="Buscar por nombre, material o SKU...">
+                    </div>
+                </div>
+
+                <ul id="lista-catalogo" class="rejilla-productos"></ul>
+
+                <div class="grupo-botones" style="justify-content: flex-end; margin-top: 26px;">
+                    <a class="boton boton-secundario" href="contacto.html">Solicitar cotización por tarima</a>
+                    <a class="boton boton-primario" href="comprar.html">Continuar al resumen de pedido</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion seccion-blanca">
+            <div class="contenedor">
+                <h2>Tabla de especificaciones de materiales</h2>
+                <p style="margin-bottom: 16px; color: #4b5d6b;">Referencia rápida de resistencia y aplicaciones recomendadas para los polímeros que comercializamos.</p>
+                <table class="tabla-datos">
+                    <thead>
+                        <tr>
+                            <th> Polímero / Clave</th>
+                            <th>Línea de productos</th>
+                            <th>Rango térmico operativo</th>
+                            <th>Uso comercial recomendado</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Polipropileno grado alimenticio (PP5)</td>
+                            <td>Recipientes herméticos con tapa de rosca</td>
+                            <td>-10 °C a 110 °C</td>
+                            <td>Conservación de alimentos preparados, salsas, semillas y refrigeración comercial.</td>
+                        </tr>
+                        <tr>
+                            <td>Polietileno de alta densidad (HDPE)</td>
+                            <td>Contenedores industriales tipo pallet</td>
+                            <td>-25 °C a 80 °C</td>
+                            <td>Estiba en almacenes, transporte en patín hidráulico, cámaras frías y talleres.</td>
+                        </tr>
+                        <tr>
+                            <td>Copolímero de impacto reforzado</td>
+                            <td>Cajas con tapa articulada, rejas y gavetas</td>
+                            <td>-15 °C a 85 °C</td>
+                            <td>Clasificación de refacciones, reparto en ruta, ferreterías y distribución mayorista.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="pie-pagina">
+        <div class="contenedor">
+            <div class="pie-rejilla">
+                <div>
+                    <h2>PlastiMayor</h2>
+                    <p>Comercializadora de envases, contenedores y artículos plásticos para negocios, almacenes y distribuidores en la Zona Metropolitana del Valle de México.</p>
+                </div>
+                <div>
+                    <h3>Secciones del sitio</h3>
+                    <ul>
+                        <li><a href="index.html">Página de inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo por categorías</a></li>
+                        <li><a href="comprar.html">Resumen de pedido y compra</a></li>
+                        <li><a href="contacto.html">Cotizaciones especiales y ubicación</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Atención comercial</h3>
+                    <ul>
+                        <li>Zona Industrial Granjas México, Iztacalco, C.P. 08400, CDMX</li>
+                        <li>Correo: <a href="mailto:ventas@plastimayor.com.mx">ventas@plastimayor.com.mx</a></li>
+                        <li>Horario: Lunes a Sábado, 8:00 a 18:00 h</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="pie-derechos">&copy; 2026 PlastiMayor Comercializadora Plástica. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
