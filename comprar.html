@@ -35,7 +35,7 @@
             <div class="contenedor">
                 <p class="ruta-navegacion"><a href="index.html">Inicio</a> / Resumen de pedido y confirmación</p>
                 <h1>Resumen de pedido y datos de entrega</h1>
-                <p>Verifica las cantidades seleccionadas, revisa la aplicación de descuentos por mayoreo y registra los datos de recepción de tu mercancía.</p>
+                <p>Verifica las cantidades seleccionadas, revisa la aplicación de descuentos por mayoreo y registra los datos de recepción de tu mercancía. <span id="indicador-bd-nube" class="estado-bd-nube" hidden>Conectado a BD en la nube</span></p>
             </div>
         </section>
 
@@ -142,11 +142,28 @@
                         </div>
 
                         <div class="grupo-botones" style="margin-top: 18px;">
-                            <button type="submit" class="boton boton-primario" style="width: 100%;">Confirmar y registrar orden de compra</button>
+                            <button type="submit" id="btn-confirmar-pedido" class="boton boton-primario" style="width: 100%;">Confirmar y registrar orden de compra</button>
                         </div>
                     </form>
 
                     <div id="mensaje-confirmacion" class="aviso-estado" hidden></div>
+                </div>
+            </div>
+
+            <div class="contenedor">
+                <div class="panel-caja seguimiento-panel" id="seguimiento-folio">
+                    <h2>Seguimiento de pedido o cotización en línea</h2>
+                    <p style="color: #4b5d6b; font-size: 0.92rem; margin-bottom: 14px;">Ingresa tu folio de compra (<strong>PM-2026-XXXX</strong>) o de cotización (<strong>COT-2026-XXX</strong>) para consultar en tiempo real su registro y estatus en la base de datos en la nube.</p>
+
+                    <form id="form-consultar-folio" class="seguimiento-formulario">
+                        <div class="campo-formulario">
+                            <label for="input-consultar-folio">Número de folio *</label>
+                            <input type="text" id="input-consultar-folio" required placeholder="Ej. PM-2026-4820 o COT-2026-315">
+                        </div>
+                        <button type="submit" id="btn-consultar-folio" class="boton boton-secundario">Consultar en base de datos</button>
+                    </form>
+
+                    <div id="resultado-consulta-folio" class="aviso-estado" hidden></div>
                 </div>
             </div>
         </section>
