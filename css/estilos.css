@@ -272,6 +272,63 @@ h3 {
     background-color: var(--fondo-alterno);
 }
 
+.boton:disabled,
+.boton-cantidad:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.estado-bd-nube {
+    align-items: center;
+    background-color: var(--fondo-verde);
+    border: 1px solid #b7dfc6;
+    border-radius: 999px;
+    color: var(--verde-estado);
+    display: inline-flex;
+    font-size: 0.78rem;
+    font-weight: bold;
+    gap: 6px;
+    padding: 3px 10px;
+}
+
+.estado-bd-nube::before {
+    background-color: var(--verde-estado);
+    border-radius: 50%;
+    content: "";
+    display: inline-block;
+    height: 8px;
+    width: 8px;
+}
+
+.estado-bd-nube.estado-local {
+    background-color: var(--fondo-alerta);
+    border-color: var(--alerta-borde);
+    color: #5c4308;
+}
+
+.estado-bd-nube.estado-local::before {
+    background-color: var(--alerta-borde);
+}
+
+.seguimiento-panel {
+    margin-top: 24px;
+}
+
+.seguimiento-formulario {
+    align-items: flex-end;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.seguimiento-formulario .campo-formulario {
+    flex: 1 1 260px;
+}
+
+.lista-partidas-folio {
+    margin: 10px 0 6px 18px;
+}
+
 /* Secciones generales */
 .seccion {
     border-bottom: 1px solid var(--borde-gris);
